@@ -1,0 +1,13 @@
+com\volunteer\match\repository\UserRepository.class
+com\volunteer\match\repository\ApplicationRepository.class
+com\volunteer\match\controller\VolunteerController.class
+com\volunteer\match\entity\Notification.class
+com\volunteer\match\repository\ProjectRepository.class
+com\volunteer\match\entity\Application.class
+com\volunteer\match\entity\User.class
+com\volunteer\match\config\WebConfig.class
+com\volunteer\match\repository\NotificationRepository.class
+com\volunteer\match\VolunteerApplication.class
+com\volunteer\match\config\WebConfig$1.class
+com\volunteer\match\entity\Project.class
+com\volunteer\match\service\MatchingService.class
